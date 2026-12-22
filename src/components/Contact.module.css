@@ -1,0 +1,149 @@
+.contact {
+  background-color: var(--off-white);
+  position: relative;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.highlight {
+  color: var(--primary-teal);
+}
+
+.contactContainer {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 3rem;
+}
+
+.infoCard, .formCard {
+  background: var(--white);
+}
+
+.formCard {
+  scroll-margin-top: 100px; /* Offset for fixed navbar on mobile */
+}
+
+@media (min-width: 993px) {
+  .formCard {
+    scroll-margin-top: 150px; /* On desktop, pushes the anchor down so the "Get in Touch" header stays visible */
+  }
+}
+
+.infoCard h3, .formCard h3 {
+  margin-bottom: 2rem;
+  color: var(--dark-navy);
+}
+
+.infoItem {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.icon {
+  font-size: 1.5rem;
+  color: var(--primary-teal);
+  background: var(--soft-blue);
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.infoItem strong {
+  display: block;
+  margin-bottom: 0.3rem;
+  color: var(--dark-navy);
+}
+
+.infoItem p {
+  font-size: 0.95rem;
+  margin-bottom: 0.2rem;
+}
+
+.whatsappBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background-color: #25D366;
+  color: white;
+  padding: 1rem;
+  border-radius: 50px;
+  font-weight: 600;
+  margin-top: 2rem;
+  transition: all var(--transition-normal);
+}
+
+.whatsappBtn:hover {
+  background-color: #1ebe57;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(37, 211, 102, 0.4);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.formGroup label {
+  font-weight: 500;
+  color: var(--text-main);
+  font-size: 0.95rem;
+}
+
+.formGroup input,
+.formGroup select {
+  padding: 1rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 1rem;
+  transition: border-color var(--transition-fast);
+  background: var(--off-white);
+}
+
+.formGroup input:focus,
+.formGroup select:focus {
+  outline: none;
+  border-color: var(--primary-teal);
+  background: var(--white);
+}
+
+@media (max-width: 992px) {
+  .contactContainer {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .infoCard, .formCard {
+    padding: 1.5rem;
+  }
+  .header {
+    margin-bottom: 2rem;
+  }
+  .infoItem {
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+  }
+  .icon {
+    width: 40px;
+    height: 40px;
+    font-size: 1.2rem;
+  }
+}
